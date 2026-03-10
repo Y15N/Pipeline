@@ -1,7 +1,7 @@
 # test_app.py
 
 def test_basic():
-    assert 1 + 1 == 2
+    assert 1 + 1 == 3
 
 def test_string():
     name = "Yashvardhan"
